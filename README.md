@@ -11,7 +11,7 @@ I hope you find something useful in my open source projects!
 
 📢 Join my Telegram group for support and collaboration: [t.me/igohub](https://t.me/igohub)
 
-🤖 Check my Apify scrapers and automations: [apify.com/igolaizola](https://apify.com/igolaizola?fpr=ig)
+🤖 Check my Apify scrapers and automations: [igoapi.com](https://igoapi.com) - [apify.com/igolaizola](https://apify.com/igolaizola?fpr=ig)
 
 Or connect direct with me on:
 
